@@ -28,7 +28,7 @@ I'm an M.Sc. Economics student at Heinrich-Heine-Universität Düsseldorf and a 
 
 ### 🌍 Languages
 
-English (C1) · German (B2) · Persian (native)
+English (C1) · German (C1) · Persian (native)
 
 ### 📫 Contact
 
