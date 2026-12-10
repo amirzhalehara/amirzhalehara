@@ -32,4 +32,4 @@ English (C1) · German (B2) · Persian (native)
 
 ### 📫 Contact
 
-[LinkedIn]((https://www.linkedin.com/in/amirhossein-zhalehara)) · amir.zhalehara@gmail.com
+[LinkedIn](https://www.linkedin.com/in/amirhossein-zhalehara) · amir.zhalehara@gmail.com
